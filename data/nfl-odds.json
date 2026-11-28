@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-11-28T13:29:27.566Z",
+  "checkedAt": "2026-11-28T21:14:25.708Z",
   "source": "ESPN scoreboard sportsbook odds",
   "games": [
     {
@@ -54,7 +54,7 @@
       "away": "NE",
       "home": "LAC",
       "kickoff": "2026-11-29T21:05Z",
-      "total": 34.5,
+      "total": 35.5,
       "spreadHome": 3,
       "source": "ESPN / DraftKings"
     },
