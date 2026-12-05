@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-05T07:29:50.739Z",
+  "checkedAt": "2026-12-05T16:31:18.419Z",
   "source": "ESPN scoreboard sportsbook odds",
   "games": [
     {
@@ -94,7 +94,7 @@
       "away": "HOU",
       "home": "PIT",
       "kickoff": "2026-12-07T01:20Z",
-      "total": 37.5,
+      "total": 36.5,
       "spreadHome": 1.5,
       "source": "ESPN / DraftKings"
     },
