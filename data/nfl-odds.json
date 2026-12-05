@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-05T00:06:00.555Z",
+  "checkedAt": "2026-12-05T07:29:50.739Z",
   "source": "ESPN scoreboard sportsbook odds",
   "games": [
     {
@@ -8,7 +8,7 @@
       "kickoff": "2026-12-06T18:00Z",
       "total": 40.5,
       "spreadHome": 7,
-      "source": "ESPN / Draft Kings"
+      "source": "ESPN / DraftKings"
     },
     {
       "away": "DET",
@@ -16,7 +16,7 @@
       "kickoff": "2026-12-06T18:00Z",
       "total": 53.5,
       "spreadHome": 6.5,
-      "source": "ESPN / Draft Kings"
+      "source": "ESPN / DraftKings"
     },
     {
       "away": "GB",
@@ -24,7 +24,7 @@
       "kickoff": "2026-12-06T18:00Z",
       "total": 43.5,
       "spreadHome": 5.5,
-      "source": "ESPN / Draft Kings"
+      "source": "ESPN / DraftKings"
     },
     {
       "away": "JAX",
@@ -32,7 +32,7 @@
       "kickoff": "2026-12-06T18:00Z",
       "total": 43.5,
       "spreadHome": -3,
-      "source": "ESPN / Draft Kings"
+      "source": "ESPN / DraftKings"
     },
     {
       "away": "LAC",
@@ -40,15 +40,15 @@
       "kickoff": "2026-12-06T18:00Z",
       "total": 41.5,
       "spreadHome": -6,
-      "source": "ESPN / Draft Kings"
+      "source": "ESPN / DraftKings"
     },
     {
       "away": "SF",
       "home": "NYG",
       "kickoff": "2026-12-06T18:00Z",
       "total": 46.5,
-      "spreadHome": 7,
-      "source": "ESPN / Draft Kings"
+      "spreadHome": 6.5,
+      "source": "ESPN / DraftKings"
     },
     {
       "away": "WSH",
@@ -56,7 +56,7 @@
       "kickoff": "2026-12-06T18:00Z",
       "total": 43.5,
       "spreadHome": 3.5,
-      "source": "ESPN / Draft Kings"
+      "source": "ESPN / DraftKings"
     },
     {
       "away": "MIA",
@@ -64,7 +64,7 @@
       "kickoff": "2026-12-06T21:05Z",
       "total": 36.5,
       "spreadHome": -16.5,
-      "source": "ESPN / Draft Kings"
+      "source": "ESPN / DraftKings"
     },
     {
       "away": "PHI",
@@ -72,7 +72,7 @@
       "kickoff": "2026-12-06T21:05Z",
       "total": 37.5,
       "spreadHome": 3.5,
-      "source": "ESPN / Draft Kings"
+      "source": "ESPN / DraftKings"
     },
     {
       "away": "BUF",
@@ -80,7 +80,7 @@
       "kickoff": "2026-12-06T21:25Z",
       "total": 44.5,
       "spreadHome": 8.5,
-      "source": "ESPN / Draft Kings"
+      "source": "ESPN / DraftKings"
     },
     {
       "away": "CAR",
@@ -88,15 +88,15 @@
       "kickoff": "2026-12-06T21:25Z",
       "total": 44.5,
       "spreadHome": -7,
-      "source": "ESPN / Draft Kings"
+      "source": "ESPN / DraftKings"
     },
     {
       "away": "HOU",
       "home": "PIT",
       "kickoff": "2026-12-07T01:20Z",
-      "total": 36.5,
+      "total": 37.5,
       "spreadHome": 1.5,
-      "source": "ESPN / Draft Kings"
+      "source": "ESPN / DraftKings"
     },
     {
       "away": "DAL",
@@ -104,7 +104,7 @@
       "kickoff": "2026-12-08T01:15Z",
       "total": 51.5,
       "spreadHome": -6.5,
-      "source": "ESPN / Draft Kings"
+      "source": "ESPN / DraftKings"
     }
   ]
 }
