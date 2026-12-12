@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-11T09:38:58.299Z",
+  "checkedAt": "2026-12-12T03:09:09.275Z",
   "source": "ESPN scoreboard sportsbook odds",
   "games": [
     {
@@ -30,7 +30,7 @@
       "away": "HOU",
       "home": "WSH",
       "kickoff": "2026-12-13T18:00Z",
-      "total": 44.5,
+      "total": 45.5,
       "spreadHome": 3,
       "source": "ESPN / DraftKings"
     },
@@ -46,7 +46,7 @@
       "away": "KC",
       "home": "CIN",
       "kickoff": "2026-12-13T18:00Z",
-      "total": 47.5,
+      "total": 48.5,
       "spreadHome": 2.5,
       "source": "ESPN / DraftKings"
     },
@@ -71,7 +71,7 @@
       "home": "DET",
       "kickoff": "2026-12-13T18:00Z",
       "total": 53.5,
-      "spreadHome": -9.5,
+      "spreadHome": -10,
       "source": "ESPN / DraftKings"
     },
     {
@@ -95,7 +95,7 @@
       "home": "SEA",
       "kickoff": "2026-12-13T21:25Z",
       "total": 39.5,
-      "spreadHome": -8.5,
+      "spreadHome": -9.5,
       "source": "ESPN / DraftKings"
     },
     {
