@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-17T03:27:53.203Z",
+  "checkedAt": "2026-12-17T10:24:53.792Z",
   "source": "ESPN scoreboard sportsbook odds",
   "games": [
     {
@@ -14,7 +14,7 @@
       "away": "SEA",
       "home": "PHI",
       "kickoff": "2026-12-19T22:00Z",
-      "total": 39.5,
+      "total": 38.5,
       "spreadHome": 11.5,
       "source": "ESPN / Draft Kings"
     },
@@ -95,7 +95,7 @@
       "home": "ARI",
       "kickoff": "2026-12-20T21:05Z",
       "total": 43.5,
-      "spreadHome": 4.5,
+      "spreadHome": 5.5,
       "source": "ESPN / Draft Kings"
     },
     {
