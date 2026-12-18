@@ -1,15 +1,7 @@
 {
-  "checkedAt": "2026-12-18T00:23:53.724Z",
+  "checkedAt": "2026-12-18T05:48:32.299Z",
   "source": "ESPN scoreboard sportsbook odds",
   "games": [
-    {
-      "away": "SF",
-      "home": "LAC",
-      "kickoff": "2026-12-18T01:15Z",
-      "total": 50.5,
-      "spreadHome": 9.5,
-      "source": "ESPN / Draft Kings"
-    },
     {
       "away": "SEA",
       "home": "PHI",
