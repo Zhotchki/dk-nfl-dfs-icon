@@ -1,71 +1,7 @@
 {
-  "checkedAt": "2026-12-20T15:10:56.434Z",
+  "checkedAt": "2026-12-20T19:31:24.902Z",
   "source": "ESPN scoreboard sportsbook odds",
   "games": [
-    {
-      "away": "ATL",
-      "home": "WSH",
-      "kickoff": "2026-12-20T18:00Z",
-      "total": 43.5,
-      "spreadHome": -5.5,
-      "source": "ESPN / DraftKings"
-    },
-    {
-      "away": "BAL",
-      "home": "PIT",
-      "kickoff": "2026-12-20T18:00Z",
-      "total": 39.5,
-      "spreadHome": -2.5,
-      "source": "ESPN / DraftKings"
-    },
-    {
-      "away": "CIN",
-      "home": "CAR",
-      "kickoff": "2026-12-20T18:00Z",
-      "total": 55.5,
-      "spreadHome": 3,
-      "source": "ESPN / DraftKings"
-    },
-    {
-      "away": "CLE",
-      "home": "NYG",
-      "kickoff": "2026-12-20T18:00Z",
-      "total": 41.5,
-      "spreadHome": -3,
-      "source": "ESPN / DraftKings"
-    },
-    {
-      "away": "IND",
-      "home": "TEN",
-      "kickoff": "2026-12-20T18:00Z",
-      "total": 46.5,
-      "spreadHome": -1.5,
-      "source": "ESPN / DraftKings"
-    },
-    {
-      "away": "JAX",
-      "home": "HOU",
-      "kickoff": "2026-12-20T18:00Z",
-      "total": 40.5,
-      "spreadHome": -3.5,
-      "source": "ESPN / DraftKings"
-    },
-    {
-      "away": "MIA",
-      "home": "GB",
-      "kickoff": "2026-12-20T18:00Z",
-      "total": 44.5,
-      "spreadHome": -13.5,
-      "source": "ESPN / DraftKings"
-    },
-    {
-      "away": "NO",
-      "home": "TB",
-      "kickoff": "2026-12-20T18:00Z",
-      "total": 43.5,
-      "spreadHome": -6.5,
-      "source": "ESPN / DraftKings"
-    },
     {
       "away": "NYJ",
       "home": "ARI",
@@ -86,7 +22,7 @@
       "away": "DEN",
       "home": "LV",
       "kickoff": "2026-12-20T21:25Z",
-      "total": 45.5,
+      "total": 44.5,
       "spreadHome": 6.5,
       "source": "ESPN / DraftKings"
     },
@@ -95,14 +31,14 @@
       "home": "MIN",
       "kickoff": "2026-12-21T01:20Z",
       "total": 45.5,
-      "spreadHome": -4.5,
+      "spreadHome": -3.5,
       "source": "ESPN / DraftKings"
     },
     {
       "away": "NE",
       "home": "KC",
       "kickoff": "2026-12-22T01:15Z",
-      "total": 37.5,
+      "total": 36.5,
       "spreadHome": -10.5,
       "source": "ESPN / DraftKings"
     },
