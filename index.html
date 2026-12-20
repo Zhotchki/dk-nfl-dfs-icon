@@ -42,6 +42,7 @@
     .sub{color:#cbd5e1;line-height:1.45;overflow-wrap:anywhere}
   .player-projection{display:block;margin-top:4px;color:#93c5fd;font-weight:600;font-size:12px}
   .lineup-tuning select{display:block;width:100%;margin-top:5px}.lineup-tuning label{font-size:12px;color:#cbd5e1}.lineup-tuning button{width:100%;margin-top:4px}
+    .weather-alert{display:inline-block;margin-top:5px;margin-right:4px;padding:4px 8px;border-radius:8px;font-size:11px;font-weight:800;line-height:1.3}.weather-high{background:#7f1d1d;color:#fecaca}.weather-watch{background:#78350f;color:#fde68a}.weather-roof{background:#334155;color:#e2e8f0}.weather-details{display:block;font-weight:500;margin-top:2px}
   </style>
 </head>
 <body>
@@ -168,12 +169,26 @@ function renderPlayers(){
   const sort=v('sort'); p.sort((a,b)=>(Number(b[sort])||0)-(Number(a[sort])||0));
   document.getElementById('players').innerHTML='<div class="card"><div class="name">Locked players ('+lockedPlayers.size+')</div><div class="meta">'+esc([...lockedPlayers.values()].join(', ')||'Select Lock on a player card')+'</div><button type="button" onclick="clearPlayerLocks()">Clear locks</button></div>'+(p.slice(0,query?250:100).map(playerCard).join('')||'<div class="loading">No matching players.</div>');
 }
+function weatherBadge(w){
+  if(!w||!['HIGH','WATCH','ROOF'].includes(w.level))return '';
+  const details=[];
+  if(w.wind!=null&&Number.isFinite(Number(w.wind)))details.push(num(w.wind,0)+' mph wind');
+  if(w.temp!=null&&Number.isFinite(Number(w.temp)))details.push(num(w.temp,0)+'°F');
+  const title=w.level==='ROOF'?'Roof unverified: '+w.label:w.level==='HIGH'?'High weather risk: '+w.label:'Weather watch: '+w.label;
+  return '<span class="weather-alert weather-'+w.level.toLowerCase()+'">⚠ '+esc(title)+(details.length?'<span class="weather-details">'+esc(details.join(' • '))+'</span>':'')+'</span>';
+}
+function playerWeatherBadge(x){
+  if(Object.prototype.hasOwnProperty.call(x,'weather'))return weatherBadge(x.weather);
+  // Compatibility with previous backend: wind is the only available weather signal.
+  const wind=Number(x.wind);
+  return x.wind!=null&&wind>=15?weatherBadge({level:wind>=25?'HIGH':'WATCH',label:'Wind',wind:wind}):'';
+}
 function playerCard(x){
   const cls=x.availability==='RISK'?'risk':(x.availability==='EXCLUDE'?'avoid':'grade');
-  return `<div class="card"><div class="row"><div><div class="name">${esc(x.name)}</div><div class="meta">${x.pos} • ${x.team} vs ${x.opp} • $${num(x.salary,0)}</div></div><div><span class="badge ${cls}">${esc(x.grade||'')}</span></div></div>
+  return `<div class="card"><div class="row"><div><div class="name">${esc(x.name)}</div>${playerWeatherBadge(x)}<div class="meta">${x.pos} • ${x.team} vs ${x.opp} • $${num(x.salary,0)}</div></div><div><span class="badge ${cls}">${esc(x.grade||'')}</span></div></div>
   <div><span class="badge tag">${esc(x.tag||'')}</span><span class="badge">${esc(x.injury||'Healthy')}</span><span class="badge">Matchup ${esc(x.matchup||'-')}</span></div>
   <div class="metrics"><div class="m"><b>${num(x.proj,1)}</b><span>Proj</span></div><div class="m"><b>${num(x.ceil,1)}</b><span>Ceiling</span></div><div class="m"><b>${num(x.value,2)}x</b><span>Value</span></div><div class="m"><b>${pct(x.boom)}</b><span>Boom</span></div></div>
-  <div class="metrics"><div class="m"><b>${pct(x.own)}</b><span>Own</span></div><div class="m"><b>${pct(x.usageTrend,true)}</b><span>Usage Trend</span></div><div class="m"><b>${num(x.implied,1)}</b><span>Team Total</span></div><div class="m"><b>${num(x.wind,0)}</b><span>Wind</span></div></div>
+  <div class="metrics"><div class="m"><b>${pct(x.own)}</b><span>Own</span></div><div class="m"><b>${pct(x.usageTrend,true)}</b><span>Usage Trend</span></div><div class="m"><b>${num(x.implied,1)}</b><span>Team Total</span></div><div class="m"><b>${x.wind==null?'—':num(x.wind,0)}</b><span>Wind (mph)</span></div></div>
   <div class="why">${esc(x.why||'')}</div>${x.id?`<button type="button" onclick="togglePlayerLock(${DATA.players.indexOf(x)})">${lockedPlayers.has(String(x.id))?'Locked — tap to unlock':'Lock player'}</button>`:''}</div>`;
 }
 function renderLineups(){
@@ -185,7 +200,7 @@ function renderLineups(){
   const notice=backtestMessage?`<div class="meta" style="margin-bottom:12px">Backtest: ${esc(backtestMessage)}</div>`:'';
   const health=DATA.portfolioHealth;
   const healthNotice=health&&health.message?`<div class="meta" style="margin-bottom:12px;padding:12px;border:1px solid ${health.status==='CURRENT'?'#475569':'#d97706'};border-radius:8px">${esc(health.message)}${health.generatedAt?' • Saved '+esc(new Date(health.generatedAt).toLocaleString()):''}</div>`:'';
-  el.innerHTML=healthNotice+notice+(projectedLineupOrder().map((l,displayIndex)=>`<div class="card"><div class="row"><div class="name">Lineup #${displayIndex+1}</div><div class="meta">$${num(l.salary,0)} • ${num(l.proj,1)} saved proj • ${lineupCeilingLabel(l)}</div></div><div class="meta" style="margin-top:8px">${l.tuning?esc({BALANCED:"Balanced",CEILING:"High ceiling",FLOOR:"Safer floor"}[l.tuning.style])+" • ":""}${l.boomBustCount==null?"":l.boomBustCount+" boom-or-bust players • "}${l.projectionSource==='saved'?'Saved player projections':'Current player projections'}</div><div class="lineup">${l.players.map((p,i)=>`<div>${['QB','RB','RB','WR','WR','WR','TE','FLEX','DST'][i]}: <b>${esc(p)}</b>${lineupPlayerMatchup(l,i)}<span class="player-projection">${l.playerProjections&&l.playerProjections[i]!=null?num(l.playerProjections[i],1)+' projected pts':'Projection unavailable'}</span>${lineupPlayerRange(l,i)}${lineupPlayerAverage(l,i)}</div>`).join('')}</div></div>`).join('')||'<div class="loading">Generate lineups in the sheet/app first.</div>');
+  el.innerHTML=healthNotice+notice+(projectedLineupOrder().map((l,displayIndex)=>`<div class="card"><div class="row"><div class="name">Lineup #${displayIndex+1}</div><div class="meta">$${num(l.salary,0)} • ${num(l.proj,1)} saved proj • ${lineupCeilingLabel(l)}</div></div><div class="meta" style="margin-top:8px">${l.tuning?esc({BALANCED:"Balanced",CEILING:"High ceiling",FLOOR:"Safer floor"}[l.tuning.style])+" • ":""}${l.boomBustCount==null?"":l.boomBustCount+" boom-or-bust players • "}${l.projectionSource==='saved'?'Saved player projections':'Current player projections'}</div><div class="lineup">${l.players.map((p,i)=>`<div>${['QB','RB','RB','WR','WR','WR','TE','FLEX','DST'][i]}: <b>${esc(p)}</b>${weatherBadge(l.playerWeather&&l.playerWeather[i])}${lineupPlayerMatchup(l,i)}<span class="player-projection">${l.playerProjections&&l.playerProjections[i]!=null?num(l.playerProjections[i],1)+' projected pts':'Projection unavailable'}</span>${lineupPlayerRange(l,i)}${lineupPlayerAverage(l,i)}</div>`).join('')}</div></div>`).join('')||'<div class="loading">Generate lineups in the sheet/app first.</div>');
 }
 function showTab(name,btn){document.querySelectorAll('.tab').forEach(x=>x.classList.remove('active'));btn.classList.add('active');document.getElementById('players').classList.toggle('hidden',name!=='players');document.getElementById('lineups').classList.toggle('hidden',name!=='lineups');document.getElementById('playerControls').classList.toggle('hidden',name!=='players');}
 function errorText(e){if(!e)return 'Unknown server error';if(typeof e==='string')return e;if(e.message)return e.message;try{return JSON.stringify(e)}catch(_){return String(e)}}
@@ -341,7 +356,7 @@ function setStatus(x){document.getElementById('status').textContent=x} function 
 function num(x,d){const n=Number(x);return isFinite(n)?n.toLocaleString(undefined,{minimumFractionDigits:d,maximumFractionDigits:d}):'-'}
 function pct(x,signed){if(x===null||x===undefined||x==='')return '—';const n=Number(x);if(!isFinite(n))return '-';return (signed&&n>0?'+':'')+(n*100).toFixed(0)+'%'}
 function esc(s){return String(s==null?'':s).replace(/[&<>"']/g,m=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#039;'}[m]))}
-if('serviceWorker' in navigator){window.addEventListener('load',()=>navigator.serviceWorker.register('./sw.js?v=1453-player-search').catch(()=>{}));}
+if('serviceWorker' in navigator){window.addEventListener('load',()=>navigator.serviceWorker.register('./sw.js?v=1455-weather-alerts').catch(()=>{}));}
 restoreLineupTuning();
 async function reconnectApp(){const connected=await loadData();if(!connected)return false;const pending=savedMobileAction();if(pending&&!mutationPending)await runMobileAction(pending,'Reconnecting to your saved request…',pending.action==='generate'?'Lineups loaded':'Update complete');return true;}
 reconnectApp();
