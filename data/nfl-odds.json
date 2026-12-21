@@ -1,46 +1,46 @@
 {
-  "checkedAt": "2026-12-21T08:42:25.894Z",
+  "checkedAt": "2026-12-21T18:48:44.349Z",
   "source": "ESPN scoreboard sportsbook odds",
   "games": [
     {
       "away": "NE",
       "home": "KC",
       "kickoff": "2026-12-22T01:15Z",
-      "total": 37.5,
+      "total": 36.5,
       "spreadHome": -10.5,
-      "source": "ESPN / DraftKings"
+      "source": "ESPN / Draft Kings"
     },
     {
       "away": "HOU",
       "home": "PHI",
       "kickoff": "2026-12-25T01:15Z",
-      "total": 37.5,
-      "spreadHome": 6.5,
-      "source": "ESPN / DraftKings"
+      "total": 36.5,
+      "spreadHome": 7,
+      "source": "ESPN / Draft Kings"
     },
     {
       "away": "GB",
       "home": "CHI",
       "kickoff": "2026-12-25T18:00Z",
-      "total": 48.5,
+      "total": 49.5,
       "spreadHome": -3.5,
-      "source": "ESPN / DraftKings"
+      "source": "ESPN / Draft Kings"
     },
     {
       "away": "BUF",
       "home": "DEN",
       "kickoff": "2026-12-25T21:30Z",
-      "total": 50.5,
+      "total": 52.5,
       "spreadHome": 3,
-      "source": "ESPN / DraftKings"
+      "source": "ESPN / Draft Kings"
     },
     {
       "away": "LAR",
       "home": "SEA",
       "kickoff": "2026-12-26T01:15Z",
       "total": 40.5,
-      "spreadHome": -4.5,
-      "source": "ESPN / DraftKings"
+      "spreadHome": -3.5,
+      "source": "ESPN / Draft Kings"
     }
   ]
 }
