@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-23T01:38:58.499Z",
+  "checkedAt": "2026-12-23T08:37:55.948Z",
   "source": "ESPN scoreboard sportsbook odds",
   "games": [
     {
@@ -14,7 +14,7 @@
       "away": "GB",
       "home": "CHI",
       "kickoff": "2026-12-25T18:00Z",
-      "total": 48.5,
+      "total": 47.5,
       "spreadHome": -3.5,
       "source": "ESPN / DraftKings"
     },
@@ -55,14 +55,14 @@
       "home": "NO",
       "kickoff": "2026-12-27T18:00Z",
       "total": 44.5,
-      "spreadHome": -6.5,
+      "spreadHome": -6,
       "source": "ESPN / DraftKings"
     },
     {
       "away": "CAR",
       "home": "PIT",
       "kickoff": "2026-12-27T18:00Z",
-      "total": 42.5,
+      "total": 43.5,
       "spreadHome": 3,
       "source": "ESPN / DraftKings"
     },
