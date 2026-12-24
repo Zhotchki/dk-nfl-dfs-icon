@@ -14,3 +14,19 @@ controls.slipRanking.value='balanced';let r=ctx.buildDiverseSlipBatch(synthetic,
 controls.slipType.value='scoringTD';r=ctx.buildDiverseSlipBatch(synthetic.filter(p=>p.Market==='Scoring TDs'),[4,6,8],2,false);assert(r.slips.length);check(r.slips,false);assert(r.slips.every(s=>s.picks.every(ctx.isSlipTD)));console.log('TD-only passed');
 controls.slipType.value='all';r=ctx.buildDiverseSlipBatch(synthetic.filter(ctx.isSlipTD),[8],5,false);assert.equal(r.slips.length,0);assert(r.notes[0].includes('mixed-prop'));console.log('no silent TD-only fallback passed');
 r=ctx.buildDiverseSlipBatch(synthetic.filter(p=>!ctx.isSlipTD(p)),[8],5,false);assert(r.slips.length);check(r.slips,true);console.log('non-TD-only pool passed');
+
+controls.slipType.value='nonTD';
+controls.slipSlate.value='all';
+data.picks=synthetic.map(p=>({...p,Position:'WR'}));
+for(const mode of ['probability','balanced','value']){
+ controls.slipRanking.value=mode;
+ const pool=ctx.slipPool();
+ assert(pool.length && pool.every(p=>!ctx.isSlipTD(p)));
+ const batch=ctx.buildDiverseSlipBatch(pool,[4,6,8],1,false);
+ assert.equal(batch.slips.length,3);
+ check(batch.slips,true);
+ assert(batch.slips.every(s=>s.picks.every(p=>!ctx.isSlipTD(p))));
+}
+data.picks=data.picks.filter(ctx.isSlipTD);
+assert.equal(ctx.slipPool().length,0);
+console.log('Non-TD only passed');
