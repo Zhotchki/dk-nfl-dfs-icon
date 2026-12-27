@@ -1,12 +1,12 @@
 {
-  "checkedAt": "2026-12-27T02:24:09.883Z",
+  "checkedAt": "2026-12-27T09:18:23.216Z",
   "source": "ESPN scoreboard sportsbook odds",
   "games": [
     {
       "away": "ARI",
       "home": "NO",
       "kickoff": "2026-12-27T18:00Z",
-      "total": 45.5,
+      "total": 44.5,
       "spreadHome": -7,
       "source": "ESPN / Draft Kings"
     },
@@ -15,7 +15,7 @@
       "home": "PIT",
       "kickoff": "2026-12-27T18:00Z",
       "total": 42.5,
-      "spreadHome": 3,
+      "spreadHome": 2.5,
       "source": "ESPN / Draft Kings"
     },
     {
@@ -47,7 +47,7 @@
       "home": "ATL",
       "kickoff": "2026-12-27T18:00Z",
       "total": 40.5,
-      "spreadHome": 3.5,
+      "spreadHome": 3,
       "source": "ESPN / Draft Kings"
     },
     {
@@ -63,7 +63,7 @@
       "home": "KC",
       "kickoff": "2026-12-27T21:25Z",
       "total": 46.5,
-      "spreadHome": 2.5,
+      "spreadHome": 3,
       "source": "ESPN / Draft Kings"
     },
     {
