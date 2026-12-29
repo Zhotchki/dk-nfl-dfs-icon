@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-29T09:55:39.786Z",
+  "checkedAt": "2026-12-29T17:50:34.985Z",
   "source": "ESPN scoreboard sportsbook odds",
   "games": [
     {
@@ -15,7 +15,7 @@
       "home": "JAX",
       "kickoff": "2027-01-02T21:30Z",
       "total": 45.5,
-      "spreadHome": -7,
+      "spreadHome": -6.5,
       "source": "ESPN / DraftKings"
     },
     {
@@ -23,7 +23,7 @@
       "home": "LAC",
       "kickoff": "2027-01-03T01:00Z",
       "total": 43.5,
-      "spreadHome": 7,
+      "spreadHome": 7.5,
       "source": "ESPN / DraftKings"
     }
   ]
