@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-31T15:38:31.351Z",
+  "checkedAt": "2026-12-31T21:47:21.255Z",
   "source": "ESPN scoreboard sportsbook odds",
   "games": [
     {
@@ -7,7 +7,7 @@
       "home": "CIN",
       "kickoff": "2027-01-01T01:15Z",
       "total": 51.5,
-      "spreadHome": -11.5,
+      "spreadHome": -10.5,
       "source": "ESPN / Draft Kings"
     },
     {
@@ -22,8 +22,8 @@
       "away": "KC",
       "home": "LAC",
       "kickoff": "2027-01-03T01:00Z",
-      "total": 43.5,
-      "spreadHome": 7.5,
+      "total": 44.5,
+      "spreadHome": 7,
       "source": "ESPN / Draft Kings"
     },
     {
@@ -31,7 +31,7 @@
       "home": "MIA",
       "kickoff": "2027-01-03T18:00Z",
       "total": 43.5,
-      "spreadHome": 15.5,
+      "spreadHome": 16.5,
       "source": "ESPN / Draft Kings"
     },
     {
@@ -55,7 +55,7 @@
       "home": "NYJ",
       "kickoff": "2027-01-03T18:00Z",
       "total": 38.5,
-      "spreadHome": 4.5,
+      "spreadHome": 3.5,
       "source": "ESPN / Draft Kings"
     },
     {
@@ -95,7 +95,7 @@
       "home": "ARI",
       "kickoff": "2027-01-03T21:05Z",
       "total": 46.5,
-      "spreadHome": 6,
+      "spreadHome": 5.5,
       "source": "ESPN / Draft Kings"
     },
     {
@@ -103,7 +103,7 @@
       "home": "CHI",
       "kickoff": "2027-01-03T21:25Z",
       "total": 49.5,
-      "spreadHome": -5.5,
+      "spreadHome": -6,
       "source": "ESPN / Draft Kings"
     },
     {
@@ -126,7 +126,7 @@
       "away": "HOU",
       "home": "GB",
       "kickoff": "2027-01-05T01:15Z",
-      "total": 41.5,
+      "total": 40.5,
       "spreadHome": -3.5,
       "source": "ESPN / Draft Kings"
     }
