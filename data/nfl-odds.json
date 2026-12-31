@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-31T07:13:16.022Z",
+  "checkedAt": "2026-12-31T15:38:31.351Z",
   "source": "ESPN scoreboard sportsbook odds",
   "games": [
     {
@@ -39,7 +39,7 @@
       "home": "CLE",
       "kickoff": "2027-01-03T18:00Z",
       "total": 41.5,
-      "spreadHome": -6,
+      "spreadHome": -6.5,
       "source": "ESPN / Draft Kings"
     },
     {
@@ -102,7 +102,7 @@
       "away": "DET",
       "home": "CHI",
       "kickoff": "2027-01-03T21:25Z",
-      "total": 50.5,
+      "total": 49.5,
       "spreadHome": -5.5,
       "source": "ESPN / Draft Kings"
     },
