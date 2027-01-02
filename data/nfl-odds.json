@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2027-01-02T05:48:09.803Z",
+  "checkedAt": "2027-01-02T13:26:59.111Z",
   "source": "ESPN scoreboard sportsbook odds",
   "games": [
     {
@@ -102,7 +102,7 @@
       "away": "PHI",
       "home": "SF",
       "kickoff": "2027-01-03T21:25Z",
-      "total": 38.5,
+      "total": 37.5,
       "spreadHome": -15.5,
       "source": "ESPN / DraftKings"
     },
