@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2027-01-01T23:59:58.148Z",
+  "checkedAt": "2027-01-02T05:48:09.803Z",
   "source": "ESPN scoreboard sportsbook odds",
   "games": [
     {
@@ -23,7 +23,7 @@
       "home": "MIA",
       "kickoff": "2027-01-03T18:00Z",
       "total": 44.5,
-      "spreadHome": 16.5,
+      "spreadHome": 15.5,
       "source": "ESPN / DraftKings"
     },
     {
@@ -95,7 +95,7 @@
       "home": "CHI",
       "kickoff": "2027-01-03T21:25Z",
       "total": 49.5,
-      "spreadHome": -5.5,
+      "spreadHome": -6,
       "source": "ESPN / DraftKings"
     },
     {
